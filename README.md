@@ -2,7 +2,7 @@
 
 An end-to-end Business Intelligence project: raw auction data is profiled, cleaned and validated in Python, modeled as a star schema, and visualized in a 4-page interactive Power BI dashboard covering sales performance, pricing against market value, depreciation, and regional and seller performance.
 
-![Executive Overview](images/01_executive_overview.png)
+![Executive Overview](images/ExecutiveOverview.png)
 
 ---
 
@@ -106,8 +106,8 @@ DIVIDE (
 
 | | |
 |---|---|
-| ![Pricing vs Market](images/02_pricing_vs_market.png) | ![Depreciation](images/03_depreciation.png) |
-| ![Region & Seller](images/04_region_seller.png) | |
+| ![Pricing vs Market](images/PricingvsMarket.png) | ![Depreciation](images/Depreciation.png) |
+| ![Region & Seller](images/RegionSeller.png) | |
 
 ## Key Insights
 
